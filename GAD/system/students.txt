@@ -1,0 +1,3 @@
+Gad,01242706D,Electricals
+Isaac,01245953B,Computer science
+Yohane,0123657B,Marketing
